@@ -1,4 +1,4 @@
-# Priya_Sec_A_Btech_-AI-ML_POSTURE_RECOGNITION_PROJECT
+# AI-ML_POSTURE_RECOGNITION_PROJECT
 🎓 Second-Year Engineering Student | 💻 Full-Stack Developer | 🤖 AI & Computer Vision Enthusiast
 
 🧠 Project Overview
